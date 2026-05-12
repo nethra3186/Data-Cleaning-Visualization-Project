@@ -1,0 +1,11 @@
+Customer,Age,City,Product,Sales
+A,23,Chennai,Laptop,55000
+B,25,Bangalore,Phone,30000
+C,,Mumbai,Tablet,25000
+D,29,Chennai,Laptop,58000
+E,22,Delhi,Phone,
+F,25,Bangalore,Phone,30000
+F,25,Bangalore,Phone,30000
+G,120,Mumbai,Laptop,900000
+H,28,Delhi,Tablet,27000
+I,26,Chennai,Phone,32000
